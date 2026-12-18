@@ -1,8 +1,7 @@
-Moses Selete
-=====================================================================================================================================
-Computer and Research Scientist
-Co-founder [Sankofa](https://github.com/SankofaLabsKE)
+<h3>Selete Moses</h3>
 
+Computer and Research Scientist<br/>
+Co-founder [Sankofa](https://github.com/SankofaLabsKE)
 
 Research Areas
 * Computational neuroscience
@@ -13,3 +12,6 @@ Research Areas
 Currently Learning
 * Qiskit programming
 * Computational Neuroscience
+
+Let’s Connect<br/>
+Reach out via: **moseswema673@gmail.com**.
